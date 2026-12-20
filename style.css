@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5e9;
+}
+
+.farm {
+    padding: 30px;
+    text-align: center;
+}
+
+.farm h1 {
+    color: #365b35;
+}
+
+.animal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.animal-form input,
+.animal-form select,
+.animal-form button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    background-color: #548c50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.time-button {
+    background-color: #d28b35;
+    margin: 15px;
+}
+
+.animals {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.animal-card {
+    width: 220px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.animal-card h2 {
+    color: #365b35;
+}
+
+.hunger-bar {
+    width: 100%;
+    height: 15px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.hunger-progress {
+    height: 100%;
+    background-color: #e5a33d;
+}
+
+.empty-message {
+    margin-top: 30px;
+    color: #666;
+}
